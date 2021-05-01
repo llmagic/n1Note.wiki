@@ -10,10 +10,16 @@
 > Addons\service.system.docker\system.d\service.system.docker.service
 `ExecStart=/storage/.kodi/addons/service.system.docker/bin/dockerd --exec-opt native.cgroupdriver=systemd \
                                                                   --log-driver=journald \
-                                                                  **--registry-mirror=https://*******.mirror.aliyuncs.com \**
+                                                                  --registry-mirror=https://*******.mirror.aliyuncs.com \
                                                                   --group=root \
                                                                   $DOCKER_DAEMON_OPTS \
                                                                   $DOCKER_STORAGE_OPTS`
+然后在SSH中运行命令
+`systemctl daemon-reload`
+`systemctl restart docker`
+再执行命令查看配置是否生效
+`docker info`
+
 docker插件：
 ADGUARD
 aria2
