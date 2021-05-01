@@ -20,7 +20,10 @@
 再执行命令查看配置是否生效
 `docker info`
 
-docker插件：
+# docker插件安装
 ADGUARD
-aria2
+## aria2
+ssh中运行
+`docker pull p3terx/aria2-pro`
+
 op
