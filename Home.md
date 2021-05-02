@@ -38,3 +38,7 @@ https://www.right.com.cn/forum/forum.php?mod=viewthread&tid=3216239&extra=page%3
 linuxserver/transmission
 ### webui
 https://github.com/ronggang/transmission-web-control/wiki/Linux-Installation-CN
+
+## filebrowser
+* filebrowser/filebrowser
+https://filebrowser.org/installation
