@@ -24,12 +24,13 @@
 `docker info`
 
 # docker插件安装
-ADGUARD
+## ADGUARD
 ## aria2
-ssh中运行
-`docker pull p3terx/aria2-pro`
-
+* p3terx/aria2-pro`
+* ariang
 ## op
+* unifreq/openwrt-aarch64
+* kanshudj/n1-openwrtgateway
 
 ## homeassistant
 https://www.right.com.cn/forum/forum.php?mod=viewthread&tid=3216239&extra=page%3D3%26filter%3Dtypeid%26typeid%3D21
