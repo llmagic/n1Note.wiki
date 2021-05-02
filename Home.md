@@ -39,7 +39,8 @@ https://www.right.com.cn/forum/forum.php?mod=viewthread&tid=3216239&extra=page%3
 * linuxserver/transmission
 ### webui
 https://github.com/ronggang/transmission-web-control/wiki/Linux-Installation-CN
-
+### 完成下载脚本
+【todo】https://github.com/ronggang/transmission-web-control/wiki/About-script-torrent-done-filename
 ## filebrowser
 * filebrowser/filebrowser
 
