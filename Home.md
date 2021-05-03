@@ -30,6 +30,7 @@
 * ariang
 ## op
 * unifreq/openwrt-aarch64
+https://blog.csdn.net/engineerlzk/article/details/102918772
 * kanshudj/n1-openwrtgateway
 
 ## homeassistant
