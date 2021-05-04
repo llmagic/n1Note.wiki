@@ -50,4 +50,4 @@ https://github.com/ronggang/transmission-web-control/wiki/Linux-Installation-CN
 
 https://filebrowser.org/installation
 
-#导航页面
+# 导航页面
