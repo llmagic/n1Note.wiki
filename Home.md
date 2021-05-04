@@ -49,3 +49,5 @@ https://github.com/ronggang/transmission-web-control/wiki/Linux-Installation-CN
 * filebrowser/filebrowser
 
 https://filebrowser.org/installation
+
+#导航页面
