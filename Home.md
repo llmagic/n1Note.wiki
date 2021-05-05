@@ -54,3 +54,5 @@ https://github.com/ronggang/transmission-web-control/wiki/Linux-Installation-CN
 https://filebrowser.org/installation
 
 # 导航页面
+## webStack
+基于wordpress的主题
