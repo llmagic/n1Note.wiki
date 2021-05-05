@@ -56,3 +56,6 @@ https://filebrowser.org/installation
 # 导航页面
 ## webStack
 基于wordpress的主题
+https://www.iowen.cn/wordpress-version-webstack/?tdsourcetag=s_pcqq_aiomsg
+### wordpress安装
+https://www.right.com.cn/forum/thread-4068670-1-1.html
