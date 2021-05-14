@@ -62,3 +62,6 @@ https://www.right.com.cn/forum/thread-4068670-1-1.html
 无法连接到数据库，ToDo
 ## heimdall
 linuxserver/heimdall:arm64v8
+# 外网访问
+## zerotier
+https://post.smzdm.com/p/a8394x07/
