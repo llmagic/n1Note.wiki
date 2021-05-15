@@ -30,10 +30,16 @@
 * ariang
 ## op
 * unifreq/openwrt-aarch64
-
+op安装
 https://blog.csdn.net/engineerlzk/article/details/102918772
-
 https://www.right.com.cn/forum/thread-4035785-1-1.html
+单臂主路由设置
+https://www.right.com.cn/forum/thread-4001710-1-1.html
+添加vlan wan口
+
+不添加vlan
+https://koolshare.cn/thread-118182-1-1.html
+
 * kanshudj/n1-openwrtgateway
 ## iobroker
 https://hub.docker.com/r/duffbeer2000/iobroker
