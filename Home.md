@@ -38,6 +38,7 @@ https://www.right.com.cn/forum/thread-4001710-1-1.html
 添加vlan wan口
 
 不添加vlan
+https://www.right.com.cn/forum/thread-4001886-1-1.html
 https://koolshare.cn/thread-118182-1-1.html
 
 * kanshudj/n1-openwrtgateway
